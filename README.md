@@ -127,7 +127,7 @@ Product purchasing with on-demand driver matching and a store-admin view of the 
 <td width="50%" valign="top">
 
 ### 💬 ChatSpace
-**SaaS chat with paid tiers** · [Live ↗](https://saas-chat-application.onrender.com) · [Repository](https://github.com/muqaddaswaheed/SAAS-CHAT-APPLICATION)
+**SaaS chat with paid tiers** · [Live ↗](https://saas-chat-application.onrender.com) · [Repository](https://github.com/muqaddaswaheed/chatspace)
 
 Real-time chat room where free users read and Pro users, upgraded through Stripe, can post.
 
