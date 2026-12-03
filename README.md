@@ -46,6 +46,8 @@ Currently a **MERN Stack Developer at Deventia Tech**. Before that I built backe
 
 <p align="center"><sub>Also: Stripe · PayFast · JWT / RBAC · WebSockets · Webhooks · Multer · ShadCN · Neon · Render · Railway · CI/CD</sub></p>
 
+<p align="center"><sub><b>AI-assisted development:</b> Claude Code · Cursor · ChatGPT · Google Antigravity</sub></p>
+
 ## Featured work
 
 <table>
