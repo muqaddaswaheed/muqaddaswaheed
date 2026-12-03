@@ -157,7 +157,20 @@ Design custom top-wear and see it on the garment in real time before ordering. T
 
 <p align="center"><sub>Also shipped: <b>JMK</b>, a production web platform for an Islamic teaching institute. Full case studies are on my <a href="https://muqaddas-s-portfolio.vercel.app/projects">portfolio</a>.</sub></p>
 
-## Activity
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muqaddaswaheed&theme=github_dark&name=Muqaddas%20Waheed&title_color=2DD4BF&icon_color=2DD4BF&chart_color=10B981" alt="Contributions in the last year" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muqaddaswaheed&theme=github_dark&title_color=2DD4BF&icon_color=2DD4BF" alt="GitHub stats" width="49.5%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muqaddaswaheed&theme=github_dark&title_color=2DD4BF" alt="Top languages by commit" width="49.5%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=muqaddaswaheed&background=0D1117&border=30363D&stroke=30363D&ring=10B981&fire=10B981&currStreakNum=E6EDF3&currStreakLabel=2DD4BF&sideNums=2DD4BF&sideLabels=E6EDF3&dates=8B949E&disable_animations=true" alt="Contribution streak" width="100%" />
+</p>
 
 <p align="center">
   <picture>
@@ -173,3 +186,5 @@ Design custom top-wear and see it on the garment in real time before ordering. T
   <b>Open to on-site, hybrid and remote roles, plus freelance and contract projects.</b><br />
   <a href="mailto:muqaddaswaheed0@gmail.com">muqaddaswaheed0@gmail.com</a> · <a href="https://www.linkedin.com/in/muqaddas-waheed">LinkedIn</a> · <a href="https://muqaddas-s-portfolio.vercel.app">Portfolio</a>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:10B981&height=120&section=footer" alt="" width="100%" />
