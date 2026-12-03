@@ -113,7 +113,7 @@ Storefront with dynamic catalogs, multi-step checkout and real-time inventory ha
 <td width="50%" valign="top">
 
 ### 🛒 Side Quest
-**E-commerce & local delivery** · <sub>in production · private client codebase</sub>
+**E-commerce & local delivery** · [Live ↗](https://side-quest.deventiatech.com) · <sub>private client codebase</sub>
 
 Product purchasing with on-demand driver matching and a store-admin view of the live fulfillment pipeline.
 
