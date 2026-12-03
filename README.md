@@ -166,12 +166,8 @@ Design custom top-wear and see it on the garment in real time before ordering. T
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muqaddaswaheed&theme=github_dark&title_color=2DD4BF&icon_color=2DD4BF" alt="GitHub stats" width="49.5%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muqaddaswaheed&theme=github_dark&title_color=2DD4BF" alt="Top languages by commit" width="49.5%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=muqaddaswaheed&background=0D1117&border=30363D&stroke=30363D&ring=10B981&fire=10B981&currStreakNum=E6EDF3&currStreakLabel=2DD4BF&sideNums=2DD4BF&sideLabels=E6EDF3&dates=8B949E&disable_animations=true" alt="Contribution streak" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=muqaddaswaheed&background=0D1117&border=30363D&stroke=30363D&ring=10B981&fire=10B981&currStreakNum=E6EDF3&currStreakLabel=2DD4BF&sideNums=2DD4BF&sideLabels=E6EDF3&dates=8B949E&disable_animations=true" alt="Total contributions and streaks" width="59%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muqaddaswaheed&theme=github_dark&title_color=2DD4BF" alt="Top languages by commit" width="39.5%" />
 </p>
 
 <p align="center">
